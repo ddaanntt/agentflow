@@ -1,0 +1,28 @@
+{
+  "tasks": [
+    {
+      "id": "tech-comparison",
+      "title": "Compare Python Web Frameworks",
+      "description": "Compare the top 3 Python web frameworks (FastAPI, Django, Flask) in terms of performance, ecosystem, ease of use, and best use cases.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ai-tools-research",
+      "title": "AI Code Generation Tools Survey",
+      "description": "Research and compare current AI code generation tools (GitHub Copilot, Cursor, Codeium, etc.) including features, pricing, and user reviews.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "database-analysis",
+      "title": "Database Selection Analysis",
+      "description": "Analyze different database options (PostgreSQL, MongoDB, Redis, SQLite) for a real-time chat application with 100k concurrent users.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "architecture-decision",
+      "title": "Microservices vs Monolith",
+      "description": "Analyze the trade-offs between microservices and monolithic architecture for a startup building an e-commerce platform.",
+      "difficulty": "medium"
+    }
+  ]
+}
